@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cl_001",
+    "title": "Getting started with the Claude API",
+    "category": "FAQ",
+    "tags": ["api", "setup", "start", "key", "integration", "sdk", "install"],
+    "content": "To get started with the Claude API: 1. Create an account at console.anthropic.com. 2. Navigate to API Keys and click 'Create New Key'. 3. Install the SDK: run 'npm install @anthropic-ai/sdk' (Node.js) or 'pip install anthropic' (Python). 4. Set your key as the ANTHROPIC_API_KEY environment variable. 5. Call the Messages API with your chosen model and prompt. Full documentation is at docs.anthropic.com. Never expose your API key in client-side or public code — treat it like a password."
+  },
+  {
+    "id": "cl_002",
+    "title": "Claude API rate limits and usage tiers",
+    "category": "Technical Issue",
+    "tags": ["rate limit", "quota", "tier", "usage", "429", "throttle", "requests per minute"],
+    "content": "Claude API rate limits depend on your usage tier. Tier 1 (new accounts): 50 requests/minute, 40,000 tokens/minute. Tier 2: 1,000 requests/minute, 160,000 tokens/minute. Limits automatically increase as you build a consistent usage and payment history. If you receive a 429 error, implement exponential backoff with jitter and retry. To request a higher limit tier, visit console.anthropic.com and navigate to Settings > Limits. Monitor real-time usage at console.anthropic.com/usage."
+  },
+  {
+    "id": "cl_003",
+    "title": "Claude API billing, pricing, and invoices",
+    "category": "Billing",
+    "tags": ["billing", "pricing", "cost", "tokens", "invoice", "payment", "credit card", "charges"],
+    "content": "Claude API is billed per token — input and output tokens are priced separately. Current per-model pricing is listed at anthropic.com/pricing. Billing cycles are monthly. You can set hard spending limits to cap costs under Settings > Billing in the console. Invoices are emailed each month and available in the console. Accepted payment: major credit/debit cards. For billing inquiries, discrepancies, or refund requests, contact billing@anthropic.com with your account email and the relevant invoice number. Claude.ai Pro subscription is $20/month for increased access on the web interface."
+  },
+  {
+    "id": "cl_004",
+    "title": "Available Claude models and when to use each",
+    "category": "FAQ",
+    "tags": ["model", "sonnet", "haiku", "opus", "version", "choose", "compare"],
+    "content": "Anthropic offers several Claude models for different use cases: Claude 3.5 Sonnet — best balance of intelligence and speed, ideal for most production tasks. Claude 3 Haiku — fastest and most cost-efficient, best for high-volume, simpler tasks. Claude 3 Opus — most capable model for complex multi-step reasoning. All models support text, image input (vision), and document analysis. Context window is up to 200,000 tokens. Use Sonnet for general development, Haiku for real-time applications, and Opus for deep analytical tasks. Full model details at docs.anthropic.com/models."
+  },
+  {
+    "id": "cl_005",
+    "title": "Claude context window and managing token limits",
+    "category": "Technical Issue",
+    "tags": ["context", "window", "token", "limit", "long document", "memory", "overflow"],
+    "content": "Claude supports a 200,000 token context window (approximately 150,000 words). This enables processing entire books, large codebases, or long conversations in a single call. Tips to manage context efficiently: Use concise system prompts. Remove irrelevant conversation turns. Summarize older history instead of passing it verbatim. Max output is 4,096 tokens standard (8,192 via the extended output beta). If you exceed the context limit, you will receive an invalid_request_error. Track token usage via the usage field in every API response."
+  },
+  {
+    "id": "cl_006",
+    "title": "Claude safety guidelines and content policy",
+    "category": "Permissions",
+    "tags": ["safety", "content", "policy", "refuse", "harmful", "blocked", "guidelines"],
+    "content": "Claude is trained to follow Anthropic's Acceptable Use Policy. Claude will decline to generate: harmful or illegal content, malware, instructions for weapons, CSAM, or content violating its guidelines. Refusals are part of its safety training — not a technical error. Operators can customize Claude's behavior within policy boundaries via system prompts. To report misuse or policy violations, use the form at anthropic.com/report. For content incorrectly refused, you may appeal via support.anthropic.com. The full usage policy is at anthropic.com/legal/usage-policy."
+  },
+  {
+    "id": "cl_007",
+    "title": "Using Claude for code generation and debugging",
+    "category": "FAQ",
+    "tags": ["code", "coding", "programming", "generate", "debug", "review", "bug", "error"],
+    "content": "Claude excels at code generation, debugging, and code review. Best practices: Specify the programming language, framework, and version. Include relevant existing code and the exact error message. Ask for explanations alongside the code. For large projects, share only the relevant file sections. Claude can write functions, classes, and tests, explain complex logic, suggest refactors, review PRs, and convert code between languages. Use Claude 3.5 Sonnet for best code quality. For complex algorithmic problems, try extended thinking mode."
+  },
+  {
+    "id": "cl_008",
+    "title": "Troubleshooting Claude API authentication errors",
+    "category": "Technical Issue",
+    "tags": ["auth", "authentication", "401", "403", "api key", "error", "invalid", "unauthorized"],
+    "content": "Common Claude API authentication errors: HTTP 401 Unauthorized — Your API key is invalid or missing. Verify it in the console under API Keys. HTTP 403 Forbidden — Your account may be suspended, or the key lacks the required permissions. Check your account status at console.anthropic.com. Troubleshooting steps: Confirm the ANTHROPIC_API_KEY environment variable is set correctly. Do not manually add a 'Bearer' prefix — the SDK handles this. Valid keys begin with 'sk-ant-'. If a key is compromised, revoke it immediately and generate a new one. For persistent issues, contact support.anthropic.com."
+  },
+  {
+    "id": "cl_009",
+    "title": "How to use tool use (function calling) with Claude",
+    "category": "Technical Issue",
+    "tags": ["tool", "function", "calling", "tools", "agent", "integration", "tool use"],
+    "content": "Claude supports tool use (function calling) for agentic workflows and integrations. To implement: 1. Define your tools in the tools parameter of your API request, including name, description, and input_schema. 2. Claude returns tool_use content blocks when it decides to call a tool. 3. Execute the tool in your application. 4. Pass results back as tool_result in the next message. Tools enable real-time data access, database queries, API integrations, and calculations. Provide precise tool descriptions for best results. Full reference and examples at docs.anthropic.com/tool-use."
+  },
+  {
+    "id": "cl_010",
+    "title": "Managing your Claude.ai account and subscription",
+    "category": "FAQ",
+    "tags": ["account", "settings", "profile", "claude.ai", "subscription", "cancel", "manage", "pro"],
+    "content": "To manage your Claude.ai account: 1. Log in at claude.ai. 2. Click your avatar in the top corner to open account settings. 3. Under 'Billing', view or update your subscription. 4. Under 'Profile', update your name and preferences. 5. Under 'Usage', track your message and feature usage. To cancel Claude.ai Pro: Go to Settings > Billing > Cancel Subscription. Access continues until the end of the billing period. For account deletion requests, email privacy@anthropic.com. Enable two-factor authentication under Settings > Security for added protection."
+  }
+]

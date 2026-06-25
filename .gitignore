@@ -1,0 +1,5 @@
+node_modules/
+log.txt
+output.csv
+.DS_Store
+__MACOSX/

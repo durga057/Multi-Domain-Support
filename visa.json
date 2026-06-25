@@ -1,0 +1,72 @@
+[
+  {
+    "id": "vi_001",
+    "title": "How to activate your new Visa card",
+    "category": "FAQ",
+    "tags": ["activate", "card", "new card", "activation", "setup"],
+    "content": "To activate your new Visa card: 1. Visit the activation website printed on the sticker affixed to your card. 2. Alternatively, call the toll-free activation number on the back of your card. 3. You will need: your full 16-digit card number, expiration date, CVV (3 digits on back), and personal verification details. 4. Set your PIN during activation. Your card is ready for immediate use once activation is confirmed. If you experience trouble activating, call the customer service number on the back of your card or contact your card-issuing bank directly."
+  },
+  {
+    "id": "vi_002",
+    "title": "Understanding Visa card fees and charges",
+    "category": "Billing",
+    "tags": ["fees", "transaction", "foreign", "currency", "charge", "annual fee", "cost"],
+    "content": "Common Visa card fees (exact amounts vary by card issuer): Foreign transaction fee — typically 1–3% on purchases outside your home country. Cash advance fee — usually 3–5% or a $10 minimum, whichever is greater. Late payment fee — up to $40 per occurrence. Annual fee — varies by card type from $0 to $500+. To review your specific fee schedule, check your Visa cardholder agreement or log in to your bank's online portal. Some premium and travel Visa cards waive foreign transaction fees entirely."
+  },
+  {
+    "id": "vi_003",
+    "title": "How to redeem Visa rewards points",
+    "category": "FAQ",
+    "tags": ["rewards", "points", "redeem", "cashback", "benefits", "loyalty", "earn"],
+    "content": "Visa rewards programs are managed by your card-issuing bank. To redeem points: 1. Log in to your bank's online banking portal or mobile app. 2. Navigate to the 'Rewards', 'Points', or 'Benefits' section. 3. Choose a redemption option: cash back statement credit, travel bookings, gift cards, or merchandise. 4. Confirm your selection. Points typically expire after 24–36 months of card inactivity. Check your bank's rewards portal or call the number on the back of your card for the full list of redemption options available on your specific card."
+  },
+  {
+    "id": "vi_004",
+    "title": "Setting up international travel notifications",
+    "category": "FAQ",
+    "tags": ["travel", "notification", "international", "abroad", "block", "decline", "overseas"],
+    "content": "Travel notifications prevent your Visa card from being incorrectly blocked when used abroad. To set up a travel notification: 1. Log in to your bank's mobile app or online banking portal. 2. Find 'Travel Notifications' or 'Manage Travel Plans'. 3. Enter your destination countries and travel dates. 4. Submit the notification. Alternatively, call the number on the back of your card. Set up notifications at least 48 hours before departure. Without a travel notification, your card may be temporarily blocked due to suspected fraudulent international activity."
+  },
+  {
+    "id": "vi_005",
+    "title": "Visa Zero Liability Policy — fraud protection explained",
+    "category": "FAQ",
+    "tags": ["zero liability", "protection", "policy", "fraud protection", "covered", "unauthorized"],
+    "content": "Visa's Zero Liability Policy ensures cardholders are not held responsible for unauthorized transactions. Key details: You pay $0 for verified fraudulent charges on your Visa card. Coverage applies to in-store, online, mobile, and ATM transactions. To be covered, you must report unauthorized charges to your bank promptly. The policy applies to personal and most business Visa cards. Notify your bank immediately upon discovering suspicious activity. Your bank will investigate and issue a provisional credit while the dispute is reviewed. This policy is enforced by Visa and administered through your card-issuing bank."
+  },
+  {
+    "id": "vi_006",
+    "title": "How to dispute a Visa transaction or chargeback",
+    "category": "Billing",
+    "tags": ["dispute", "chargeback", "wrong charge", "merchant", "refund", "overcharged", "billing error"],
+    "content": "To dispute a Visa charge: 1. First, attempt to resolve the issue directly with the merchant (this is the fastest path). 2. If unresolved after 7 business days, contact your card-issuing bank. 3. Call the number on the back of your card or log in to online banking and select the transaction. 4. Choose the dispute reason: unrecognized charge, item not received, incorrect amount, duplicate charge, etc. 5. Your bank will open a formal dispute (chargeback) investigation, which typically takes 30–90 days. 6. A provisional credit may be applied to your account during the investigation. Keep all receipts and merchant communications."
+  },
+  {
+    "id": "vi_007",
+    "title": "Visa contactless payments and tap-to-pay",
+    "category": "FAQ",
+    "tags": ["contactless", "tap", "nfc", "paywave", "tap to pay", "apple pay", "google pay"],
+    "content": "Visa contactless (Visa payWave) lets you pay by tapping at enabled terminals. How to use: Look for the contactless symbol (four curved lines) on the payment terminal. Hold your Visa card or mobile device within 4 cm of the reader for 1–2 seconds. Transactions under the contactless limit (usually $100 USD) do not require a PIN. Higher amounts may prompt card insertion and PIN entry. Contactless transactions use one-time encrypted codes, making them highly secure. To use on mobile, add your Visa card to Apple Pay, Google Pay, or Samsung Pay through your bank's app or wallet settings."
+  },
+  {
+    "id": "vi_008",
+    "title": "How to monitor and track your Visa card spending",
+    "category": "FAQ",
+    "tags": ["spending", "track", "statement", "balance", "transactions", "budget", "alerts"],
+    "content": "To monitor your Visa card spending: 1. Download your card issuer's mobile app for real-time transaction notifications. 2. Log in to online banking to view the full transaction history and available balance. 3. Set up spending alerts — go to account settings and configure SMS or email alerts for each transaction, large purchases, or when your balance drops below a threshold. 4. Download monthly PDF statements from the portal for records. Most banks provide spending category breakdowns. Third-party apps like Mint or YNAB can also aggregate your spending data."
+  },
+  {
+    "id": "vi_009",
+    "title": "What to do when your Visa card is declined",
+    "category": "Technical Issue",
+    "tags": ["declined", "rejected", "not working", "payment failed", "card refused", "error"],
+    "content": "If your Visa card is declined at a terminal or online: 1. Check your available credit or account balance — you may have reached your limit. 2. Verify the card expiry date and CVV are correct (for online purchases). 3. Confirm the card is activated. 4. Check if you've exceeded your daily spending or cash advance limit. 5. Try a different terminal — the merchant's reader may be faulty. 6. Ensure no travel block is active if you are abroad. 7. Check if you have frozen the card in your banking app. If still declined after these steps, call the number on the back of your card immediately."
+  },
+  {
+    "id": "vi_010",
+    "title": "Visa Secure — 3D Secure online authentication",
+    "category": "Technical Issue",
+    "tags": ["3d secure", "visa secure", "otp", "online payment", "verification", "authentication", "one time password"],
+    "content": "Visa Secure (3D Secure) adds an extra layer of authentication for online purchases. When triggered: An authentication screen appears during online checkout. You will receive a One-Time Password (OTP) via SMS to your registered mobile number. Enter the OTP to complete the payment. Some low-risk transactions use 'frictionless flow' — you are authenticated silently without an OTP. If you are not receiving OTPs, ensure your registered phone number is up to date with your bank. Contact your bank if Visa Secure prompts are appearing on purchases you did not initiate — this could indicate attempted misuse."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "ai-support-triage-agent",
+  "version": "1.0.0",
+  "description": "Terminal-based AI Support Triage Agent for HackerRank, Claude, and Visa",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "dev": "node agent.js",
+    "batch": "node run_tickets.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

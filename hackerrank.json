@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hr_001",
+    "title": "How to reset your HackerRank password",
+    "category": "Account Access",
+    "tags": ["password", "reset", "login", "forgot", "locked"],
+    "content": "To reset your HackerRank password: 1. Visit hackerrank.com/login. 2. Click 'Forgot Password?' below the login form. 3. Enter your registered email address and click Submit. 4. Check your inbox for a password reset email (check spam if not found). 5. Click the reset link — it is valid for 24 hours only. 6. Create a new strong password and confirm it. If you still cannot access your account after following these steps, contact support@hackerrank.com with your registered email and account username."
+  },
+  {
+    "id": "hr_002",
+    "title": "How to submit a coding challenge",
+    "category": "Technical Issue",
+    "tags": ["submit", "code", "challenge", "test", "submission", "compile", "run"],
+    "content": "To submit a coding challenge on HackerRank: 1. Write your solution in the code editor. 2. Click 'Run Code' to test with the provided sample test cases. 3. Once satisfied with the output, click 'Submit Code'. 4. Your submission is scored automatically against all hidden test cases. Note: Each problem has a fixed number of allowed submissions. You can view your submission history under 'My Submissions' on the problem page. If your code runs correctly locally but fails on HackerRank, check the time limit and memory limit specified in the problem statement."
+  },
+  {
+    "id": "hr_003",
+    "title": "HackerRank subscription plans and billing",
+    "category": "Billing",
+    "tags": ["billing", "subscription", "payment", "plan", "upgrade", "premium", "cancel", "refund"],
+    "content": "HackerRank offers free and premium plans. To manage your subscription: Go to Settings > Billing in your account dashboard. You can upgrade, downgrade, or cancel your plan at any time. Billing cycles are monthly or annual. Cancellation takes effect at the end of the current billing period — you retain access until then. For billing issues, incorrect charges, or refund requests, email billing@hackerrank.com with your registered account email and the transaction ID. Refunds are typically processed within 5–7 business days."
+  },
+  {
+    "id": "hr_004",
+    "title": "How to download your HackerRank skill certificate",
+    "category": "FAQ",
+    "tags": ["certificate", "download", "skill", "verification", "credential", "share"],
+    "content": "To download your HackerRank certificate after passing a Skills Certification test: 1. Log in to your account. 2. Go to your Profile page. 3. Scroll to the 'Certificates' section. 4. Click 'Download Certificate' (PDF) or 'Share' for a shareable link. Each certificate includes a unique verification URL that employers can use to confirm its authenticity. If your certificate is not appearing, ensure your test score met the minimum qualifying threshold. Processing can take up to 15 minutes after test completion."
+  },
+  {
+    "id": "hr_005",
+    "title": "HackerRank for Work — inviting and managing candidates",
+    "category": "FAQ",
+    "tags": ["recruiter", "candidate", "invite", "work", "hiring", "test", "assessment"],
+    "content": "HackerRank for Work lets recruiters create and send technical assessments. To invite candidates: 1. Log in to your HackerRank for Work dashboard. 2. Create a new test or select an existing one. 3. Click 'Invite Candidates' and enter their email addresses. 4. Set the deadline, time limit, and any special instructions. 5. Click Send. Candidates receive an automated invitation email. You can track real-time results from the dashboard. For bulk invitations, use the CSV upload feature. Contact enterprise@hackerrank.com for enterprise support."
+  },
+  {
+    "id": "hr_006",
+    "title": "HackerRank API rate limits and developer integrations",
+    "category": "Technical Issue",
+    "tags": ["api", "rate limit", "integration", "developer", "429", "quota"],
+    "content": "HackerRank API rate limits by plan: Free tier — 100 requests/hour. Premium — 1,000 requests/hour. Enterprise — custom limits. If you receive a 429 Too Many Requests error, you have exceeded your hourly limit. Implement exponential backoff and retry after the reset window. API keys can be generated under Settings > API Keys in your dashboard. Keep your API key secret — never expose it in client-side code. For enterprise usage or custom integration requirements, contact enterprise@hackerrank.com."
+  },
+  {
+    "id": "hr_007",
+    "title": "Contest rules, plagiarism policy, and appeals",
+    "category": "FAQ",
+    "tags": ["contest", "plagiarism", "rules", "cheating", "ban", "appeal", "disqualify"],
+    "content": "HackerRank contests enforce strict rules against plagiarism and cheating. Prohibited actions include: copying solutions from other participants, sharing your solution during an active contest, using unauthorized external tools or AI assistants. Violations result in immediate disqualification and may lead to a permanent account ban. If you believe you were incorrectly flagged, submit an appeal to support@hackerrank.com within 7 days of receiving the disqualification notice. Include your username, the contest name, your submission link, and a detailed explanation."
+  },
+  {
+    "id": "hr_008",
+    "title": "Changing your HackerRank username",
+    "category": "FAQ",
+    "tags": ["username", "change", "profile", "display name", "rename"],
+    "content": "To change your HackerRank username: 1. Log in and go to your Profile Settings. 2. Click 'Edit Profile'. 3. Update the username field and save changes. Important rules: Username changes are permitted once every 90 days. Your old username becomes available for others to claim immediately. Your leaderboard rankings, badges, and submission history are all preserved. HackerRank usernames must be unique and follow community guidelines. For any issues with username changes, contact support@hackerrank.com."
+  },
+  {
+    "id": "hr_009",
+    "title": "Supported programming languages and execution environment",
+    "category": "Technical Issue",
+    "tags": ["language", "compiler", "python", "java", "c++", "javascript", "environment", "runtime"],
+    "content": "HackerRank supports 35+ programming languages including Python 3, Java 15, C++17, JavaScript (Node.js), Go, Rust, Ruby, and more. The execution environment includes: configurable CPU time limits (1–10 seconds per problem), memory limits (typically 256MB–512MB), no external internet access during tests, and standard libraries only. If you encounter compilation errors: verify you selected the correct language version in the dropdown, check for unsupported libraries, and confirm function signatures match the problem requirements."
+  },
+  {
+    "id": "hr_010",
+    "title": "Setting up Two-Factor Authentication (2FA)",
+    "category": "Permissions",
+    "tags": ["2fa", "two factor", "security", "authentication", "totp", "authenticator"],
+    "content": "To enable Two-Factor Authentication on HackerRank: 1. Go to Settings > Security. 2. Click 'Enable Two-Factor Authentication'. 3. Scan the displayed QR code with an authenticator app (Google Authenticator or Authy recommended). 4. Enter the 6-digit verification code to confirm setup. Once enabled, you will need your authenticator code at every login. Important: Save your backup codes in a secure location — they allow account recovery if you lose your device. To disable 2FA, visit the same Security settings page."
+  }
+]
